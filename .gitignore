@@ -1,0 +1,22 @@
+# secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.jks
+*.keystore
+# java
+target/
+build/
+.gradle/
+# node / expo
+node_modules/
+dist/
+.expo/
+# editors and OS
+.idea/
+.vscode/
+*.iml
+.DS_Store
+*.log
