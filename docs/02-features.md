@@ -5,10 +5,11 @@ A payment counts only after the collector confirms it, and a draw opens only whe
 ## Joining
 
 1. The member taps **Continue with Telegram** and shares their phone number with the bot.
-2. They set a 4-digit PIN.
-3. They open an invite link, and the collector approves them.
+2. The bot replies with a 6-digit code, which they type into the app. This stops someone who sends another person a login link from getting into that account.
+3. They set a 4-digit PIN.
+4. They open an invite link, and the collector approves them.
 
-A member without Telegram signs in with a one-time invite code from the collector, then a phone number and PIN.
+A member without Telegram signs in with a one-time invite code from the collector, their phone number and name, then set a PIN.
 
 ## One round
 
