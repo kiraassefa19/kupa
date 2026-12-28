@@ -1,0 +1,14 @@
+# PostgreSQL for local development
+services:
+  db:
+    image: postgres:18
+    environment:
+      POSTGRES_DB: kupa
+      POSTGRES_USER: kupa
+      POSTGRES_PASSWORD: ${KUPA_DB_PASSWORD:?set KUPA_DB_PASSWORD}
+    ports:
+      - "127.0.0.1:${KUPA_DB_PORT:-5432}:5432"
+    volumes:
+      - kupa-db:/var/lib/postgresql
+volumes:
+  kupa-db:
