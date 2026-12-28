@@ -19,6 +19,16 @@ Flyway creates the tables on first start.
 
 The docs are public. Set `KUPA_API_DOCS=false` in production to turn them off.
 
+## Test with a phone
+
+Needs PostgreSQL installed, but no Docker. The phone must be on the same network.
+
+```sh
+dev/run.sh          # database and backend on port 8095
+dev/demo.sh code    # in another terminal: an invite code for the first account
+dev/demo.sh fill    # after creating an equb in the app: fill it with demo members
+```
+
 ## Test
 
 The tests use a real PostgreSQL database and leave their data in it, so use a separate one.

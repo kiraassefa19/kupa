@@ -2,7 +2,7 @@
 
 Kupa (ዘመናዊ እቁብ) runs an equb on iOS and Android: who has paid, whose turn it is and who has already received. It records payments and **does not hold money**.
 
-**Status:** the backend API works and is tested. The mobile app is not started.
+**Status:** the backend API is tested. The mobile app works against it in a web preview and still needs testing on phones.
 
 ## Layout
 
